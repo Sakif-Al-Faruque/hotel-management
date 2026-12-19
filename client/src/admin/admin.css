@@ -1,0 +1,66 @@
+.admin { min-height: 100vh; background: var(--cream); }
+.admin h1 { font-size: 34px; line-height: 1.2; }
+.admin h2 { font-size: 20px; line-height: 1.35; }
+.admin-header { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 32px; background: #fff; }
+.admin-header img { width: auto; height: 72px; }
+.admin-header div { display: flex; flex-wrap: wrap; justify-content: end; gap: 8px; }
+.admin-tabs { display: flex; gap: 4px; overflow-x: auto; padding: 0 32px; background: var(--green); color: #fff; }
+.admin-tabs a { padding: 12px 18px; border-bottom: 3px solid transparent; white-space: nowrap; }
+.admin-tabs a:hover { background: rgb(255 255 255 / .08); }
+.admin-tabs a[aria-current] { border-color: #d0b78f; }
+.admin-main { max-width: 1040px; margin: 0 auto; padding: 12px 32px 80px; }
+.admin-error { margin: 24px 32px; }
+.notice { min-height: 28px; color: var(--green); font-weight: 500; }
+.form-error { color: #a02c1c; font-weight: 500; }
+
+.plain-button { display: inline-flex; align-items: center; justify-content: center; min-height: 40px; padding: 0 14px; border: 1px solid #b9bab5; background: #fff; font-size: 15px; white-space: nowrap; }
+.plain-button:hover { border-color: var(--ink); }
+.plain-button.danger { border-color: #a02c1c; background: #a02c1c; color: #fff; }
+.admin button:disabled { opacity: .6; cursor: default; }
+
+.panel-head { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 24px; }
+.panel-head .button { flex: none; }
+.entries { display: grid; gap: 12px; }
+.entries li { display: flex; align-items: center; gap: 20px; padding: 14px; background: #fff; }
+.entries img, .entry-icon { flex: none; width: 128px; height: 92px; object-fit: cover; background: var(--stone); }
+.entry-icon { display: grid; place-items: center; width: 72px; height: 72px; color: var(--green); }
+.entry-text { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.badge { display: inline-block; margin-top: 6px; padding: 1px 10px; background: #e6ebe3; color: #3e4a3a; font-size: 14px; font-weight: 500; }
+.badge.off { background: #f6e3df; color: #8a2617; }
+.entry-buttons { display: flex; flex-wrap: wrap; gap: 8px; }
+
+.fields { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.fields > * { grid-column: 1 / -1; }
+.fields > .half { grid-column: span 1; }
+.fields label, .field { display: flex; flex-direction: column; gap: 6px; font-weight: 500; }
+.fields input:not([type=checkbox]), .fields select, .fields textarea { width: 100%; min-height: 44px; padding: 9px 12px; border: 1px solid #b9bab5; border-radius: 0; background: #fff; color: inherit; font: 16px/1.5 var(--body); }
+.fields textarea { resize: vertical; }
+.fields .check { flex-direction: row; align-items: center; min-height: 40px; font-weight: 400; }
+.fields .check input { width: 18px; height: 18px; accent-color: var(--green); }
+.fields .button { justify-self: start; }
+.hotel-form { max-width: 560px; }
+.photo-field { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
+.photo-field img { width: 150px; height: 110px; object-fit: cover; }
+.photo-field input { flex: 1; min-width: 220px; }
+
+.edit { width: min(680px, 100% - 24px); max-height: calc(100dvh - 24px); padding: 28px; border: 0; color: var(--ink); box-shadow: 0 20px 60px rgb(0 0 0 / .3); }
+.edit::backdrop { background: rgb(10 14 10 / .6); }
+.admin .edit h2 { margin-bottom: 18px; font-size: 28px; }
+.edit .form-error { margin-top: 16px; }
+.edit-buttons { display: flex; justify-content: end; gap: 10px; margin-top: 24px; }
+.edit-buttons .plain-button { min-height: 44px; }
+
+.auth-card { max-width: 460px; margin: 48px auto; padding: 36px; background: #fff; }
+.auth-card .button { width: 100%; }
+
+@media (max-width: 720px) {
+  .admin-header, .admin-tabs, .admin-main { padding-inline: 16px; }
+  .admin-header img { height: 56px; }
+  .panel-head { flex-direction: column; align-items: start; }
+  .entries li { flex-wrap: wrap; gap: 14px; }
+  .entries img { width: 96px; height: 72px; }
+  .entry-buttons { width: 100%; }
+  .entry-buttons > * { flex: 1; }
+  .auth-card { margin: 24px 16px; padding: 24px; }
+  .edit { padding: 20px; }
+}
